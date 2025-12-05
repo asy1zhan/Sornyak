@@ -1,0 +1,7 @@
+# полный путь к папке с датасетом
+train: C:/Users/User/Desktop/Sornyak_CV/data/train/images
+val: C:/Users/User/Desktop/Sornyak_CV/data/valid/images
+test: C:/Users/User/Desktop/Sornyak_CV/data/test/images
+
+nc: 2        # количество классов
+names: ['weed', 'crop']   # названия классов в том же порядке, как размечал в Roboflow

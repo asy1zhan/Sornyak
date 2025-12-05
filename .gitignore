@@ -1,0 +1,14 @@
+# виртуальное окружение
+venv/
+
+# результаты обучения и большие файлы
+runs/
+data/train/
+data/valid/
+data/test/
+*.pt
+*.pth
+
+# мусор питона
+__pycache__/
+*.pyc
